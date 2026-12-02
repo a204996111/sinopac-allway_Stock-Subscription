@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-02 01:10",
+        "update_time": "2026-12-03 06:33",
         "list": [
             {
                 "name": "英柏得",
@@ -14,7 +14,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 68.1,
+                "currentPrice": 67.3,
                 "isEmerging": true
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 98.8,
+                "currentPrice": 98.0,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 18.88,
                 "shares": 1000,
-                "currentPrice": 40.45,
+                "currentPrice": 37.0,
                 "isEmerging": true
             },
             {
@@ -53,7 +53,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 60.75,
                 "shares": 1000,
-                "currentPrice": 69.5,
+                "currentPrice": 77.0,
                 "isEmerging": true
             },
             {
@@ -66,7 +66,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 53.8,
+                "currentPrice": 52.9,
                 "isEmerging": true
             },
             {
@@ -92,7 +92,7 @@
                 "disburseDate": "115/12/17",
                 "subPrice": 59.8,
                 "shares": 1000,
-                "currentPrice": 74.5,
+                "currentPrice": 75.2,
                 "isEmerging": true
             }
         ]
