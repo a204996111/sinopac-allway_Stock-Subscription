@@ -2,8 +2,21 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-03 06:33",
+        "update_time": "2026-12-04 09:53",
         "list": [
+            {
+                "name": "禾碩康-KY",
+                "code": "7874",
+                "market": "第一上市公司初上市",
+                "startDate": "115/12/10",
+                "endDate": "115/12/14",
+                "lotteryDate": "115/12/16",
+                "disburseDate": "115/12/22",
+                "subPrice": 115.0,
+                "shares": 1000,
+                "currentPrice": 0.0,
+                "isEmerging": true
+            },
             {
                 "name": "英柏得",
                 "code": "7843",
@@ -14,7 +27,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 67.3,
+                "currentPrice": 66.2,
                 "isEmerging": true
             },
             {
@@ -27,7 +40,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 98.0,
+                "currentPrice": 96.5,
                 "isEmerging": true
             },
             {
@@ -40,7 +53,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 18.88,
                 "shares": 1000,
-                "currentPrice": 37.0,
+                "currentPrice": 36.0,
                 "isEmerging": true
             },
             {
@@ -53,7 +66,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 60.75,
                 "shares": 1000,
-                "currentPrice": 77.0,
+                "currentPrice": 62.9,
                 "isEmerging": true
             },
             {
@@ -66,7 +79,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 52.9,
+                "currentPrice": 70.2,
                 "isEmerging": true
             },
             {
@@ -79,7 +92,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 532.0,
                 "shares": 1000,
-                "currentPrice": 635.0,
+                "currentPrice": 641.0,
                 "isEmerging": true
             },
             {
@@ -92,7 +105,7 @@
                 "disburseDate": "115/12/17",
                 "subPrice": 59.8,
                 "shares": 1000,
-                "currentPrice": 75.2,
+                "currentPrice": 74.8,
                 "isEmerging": true
             }
         ]
