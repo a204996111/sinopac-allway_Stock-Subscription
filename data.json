@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-04 22:34",
+        "update_time": "2026-12-05 16:53",
         "list": [
             {
                 "name": "禾碩康-KY",
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 63.0,
+                "currentPrice": 64.3,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 96.8,
+                "currentPrice": 95.9,
                 "isEmerging": true
             },
             {
@@ -79,7 +79,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 69.0,
+                "currentPrice": 70.0,
                 "isEmerging": true
             },
             {
@@ -92,7 +92,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 532.0,
                 "shares": 1000,
-                "currentPrice": 641.0,
+                "currentPrice": 670.0,
                 "isEmerging": true
             },
             {
@@ -105,7 +105,7 @@
                 "disburseDate": "115/12/17",
                 "subPrice": 59.8,
                 "shares": 1000,
-                "currentPrice": 76.2,
+                "currentPrice": 75.0,
                 "isEmerging": true
             }
         ]
