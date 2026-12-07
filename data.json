@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-06 16:39",
+        "update_time": "2026-12-07 17:38",
         "list": [
             {
                 "name": "禾碩康-KY",
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 64.3,
+                "currentPrice": 58.3,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 95.9,
+                "currentPrice": 94.5,
                 "isEmerging": true
             },
             {
@@ -53,7 +53,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 18.88,
                 "shares": 1000,
-                "currentPrice": 37.5,
+                "currentPrice": 37.0,
                 "isEmerging": true
             },
             {
@@ -66,7 +66,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 60.75,
                 "shares": 1000,
-                "currentPrice": 74.0,
+                "currentPrice": 79.0,
                 "isEmerging": true
             },
             {
@@ -79,7 +79,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 70.0,
+                "currentPrice": 63.8,
                 "isEmerging": true
             },
             {
@@ -92,7 +92,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 532.0,
                 "shares": 1000,
-                "currentPrice": 670.0,
+                "currentPrice": 617.0,
                 "isEmerging": true
             },
             {
@@ -105,7 +105,7 @@
                 "disburseDate": "115/12/17",
                 "subPrice": 59.8,
                 "shares": 1000,
-                "currentPrice": 75.0,
+                "currentPrice": 74.8,
                 "isEmerging": true
             }
         ]
