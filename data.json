@@ -2,8 +2,47 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-08 19:45",
+        "update_time": "2026-12-09 20:30",
         "list": [
+            {
+                "name": "吉晟生",
+                "code": "7762",
+                "market": "初上櫃",
+                "startDate": "115/12/16",
+                "endDate": "115/12/18",
+                "lotteryDate": "115/12/22",
+                "disburseDate": "115/12/29",
+                "subPrice": 36.4,
+                "shares": 1000,
+                "currentPrice": 45.15,
+                "isEmerging": true
+            },
+            {
+                "name": "普達系統",
+                "code": "6599",
+                "market": "初上櫃",
+                "startDate": "115/12/16",
+                "endDate": "115/12/18",
+                "lotteryDate": "115/12/22",
+                "disburseDate": "115/12/29",
+                "subPrice": 25.5,
+                "shares": 1000,
+                "currentPrice": 34.4,
+                "isEmerging": true
+            },
+            {
+                "name": "科明",
+                "code": "7881",
+                "market": "初上櫃",
+                "startDate": "115/12/16",
+                "endDate": "115/12/18",
+                "lotteryDate": "115/12/22",
+                "disburseDate": "115/12/29",
+                "subPrice": 50.0,
+                "shares": 1000,
+                "currentPrice": 62.0,
+                "isEmerging": true
+            },
             {
                 "name": "禾碩康-KY",
                 "code": "7874",
@@ -27,7 +66,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 57.5,
+                "currentPrice": 51.0,
                 "isEmerging": true
             },
             {
@@ -40,7 +79,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 96.5,
+                "currentPrice": 94.3,
                 "isEmerging": true
             },
             {
@@ -53,7 +92,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 18.88,
                 "shares": 1000,
-                "currentPrice": 37.25,
+                "currentPrice": 35.75,
                 "isEmerging": true
             },
             {
@@ -66,7 +105,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 60.75,
                 "shares": 1000,
-                "currentPrice": 76.9,
+                "currentPrice": 71.5,
                 "isEmerging": true
             },
             {
@@ -79,7 +118,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 62.5,
+                "currentPrice": 58.3,
                 "isEmerging": true
             },
             {
@@ -92,7 +131,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 532.0,
                 "shares": 1000,
-                "currentPrice": 611.0,
+                "currentPrice": 554.0,
                 "isEmerging": true
             },
             {
@@ -105,7 +144,7 @@
                 "disburseDate": "115/12/17",
                 "subPrice": 59.8,
                 "shares": 1000,
-                "currentPrice": 74.8,
+                "currentPrice": 71.2,
                 "isEmerging": true
             }
         ]
