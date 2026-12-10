@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-09 20:30",
+        "update_time": "2026-12-10 23:11",
         "list": [
             {
                 "name": "吉晟生",
@@ -14,7 +14,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 45.15,
+                "currentPrice": 44.35,
                 "isEmerging": true
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 25.5,
                 "shares": 1000,
-                "currentPrice": 34.4,
+                "currentPrice": 33.6,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 50.0,
                 "shares": 1000,
-                "currentPrice": 62.0,
+                "currentPrice": 61.0,
                 "isEmerging": true
             },
             {
@@ -66,7 +66,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.0,
                 "shares": 1000,
-                "currentPrice": 51.0,
+                "currentPrice": 50.2,
                 "isEmerging": true
             },
             {
@@ -79,7 +79,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 72.0,
                 "shares": 1000,
-                "currentPrice": 94.3,
+                "currentPrice": 92.6,
                 "isEmerging": true
             },
             {
@@ -92,7 +92,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 18.88,
                 "shares": 1000,
-                "currentPrice": 35.75,
+                "currentPrice": 35.1,
                 "isEmerging": true
             },
             {
@@ -105,7 +105,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 60.75,
                 "shares": 1000,
-                "currentPrice": 71.5,
+                "currentPrice": 69.5,
                 "isEmerging": true
             },
             {
@@ -118,7 +118,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 45.2,
                 "shares": 1000,
-                "currentPrice": 58.3,
+                "currentPrice": 57.9,
                 "isEmerging": true
             },
             {
@@ -131,20 +131,7 @@
                 "disburseDate": "115/12/18",
                 "subPrice": 532.0,
                 "shares": 1000,
-                "currentPrice": 554.0,
-                "isEmerging": true
-            },
-            {
-                "name": "耐特",
-                "code": "8058",
-                "market": "初上市",
-                "startDate": "115/12/07",
-                "endDate": "115/12/09",
-                "lotteryDate": "115/12/11",
-                "disburseDate": "115/12/17",
-                "subPrice": 59.8,
-                "shares": 1000,
-                "currentPrice": 71.2,
+                "currentPrice": 541.0,
                 "isEmerging": true
             }
         ]
