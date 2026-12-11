@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-10 23:11",
+        "update_time": "2026-12-12 00:13",
         "list": [
             {
                 "name": "吉晟生",
@@ -14,7 +14,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 44.35,
+                "currentPrice": 43.85,
                 "isEmerging": true
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 25.5,
                 "shares": 1000,
-                "currentPrice": 33.6,
+                "currentPrice": 30.75,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 50.0,
                 "shares": 1000,
-                "currentPrice": 61.0,
+                "currentPrice": 59.0,
                 "isEmerging": true
             },
             {
@@ -54,84 +54,6 @@
                 "subPrice": 115.0,
                 "shares": 1000,
                 "currentPrice": 0.0,
-                "isEmerging": true
-            },
-            {
-                "name": "英柏得",
-                "code": "7843",
-                "market": "初上市",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 45.0,
-                "shares": 1000,
-                "currentPrice": 50.2,
-                "isEmerging": true
-            },
-            {
-                "name": "宏偉",
-                "code": "4565",
-                "market": "初上櫃",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 72.0,
-                "shares": 1000,
-                "currentPrice": 92.6,
-                "isEmerging": true
-            },
-            {
-                "name": "登豐",
-                "code": "7872",
-                "market": "初上櫃",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 18.88,
-                "shares": 1000,
-                "currentPrice": 35.1,
-                "isEmerging": true
-            },
-            {
-                "name": "大大寬頻",
-                "code": "7901",
-                "market": "初上市",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 60.75,
-                "shares": 1000,
-                "currentPrice": 69.5,
-                "isEmerging": true
-            },
-            {
-                "name": "華芸科技",
-                "code": "7801",
-                "market": "初上櫃",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 45.2,
-                "shares": 1000,
-                "currentPrice": 57.9,
-                "isEmerging": true
-            },
-            {
-                "name": "貝爾威勒",
-                "code": "7861",
-                "market": "初上市",
-                "startDate": "115/12/08",
-                "endDate": "115/12/10",
-                "lotteryDate": "115/12/14",
-                "disburseDate": "115/12/18",
-                "subPrice": 532.0,
-                "shares": 1000,
-                "currentPrice": 541.0,
                 "isEmerging": true
             }
         ]
