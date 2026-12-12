@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-12 00:13",
+        "update_time": "2026-12-12 23:28",
         "list": [
             {
                 "name": "吉晟生",
@@ -14,7 +14,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 43.85,
+                "currentPrice": 42.2,
                 "isEmerging": true
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 25.5,
                 "shares": 1000,
-                "currentPrice": 30.75,
+                "currentPrice": 30.8,
                 "isEmerging": true
             },
             {
