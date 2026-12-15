@@ -2,8 +2,21 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-14 23:26",
+        "update_time": "2026-12-16 04:07",
         "list": [
+            {
+                "name": "饗賓",
+                "code": "7883",
+                "market": "初上市",
+                "startDate": "115/12/22",
+                "endDate": "115/12/24",
+                "lotteryDate": "115/12/29",
+                "disburseDate": "116/01/05",
+                "subPrice": 192.0,
+                "shares": 1000,
+                "currentPrice": 248.5,
+                "isEmerging": true
+            },
             {
                 "name": "吉晟生",
                 "code": "7762",
@@ -14,7 +27,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 43.95,
+                "currentPrice": 41.2,
                 "isEmerging": true
             },
             {
@@ -40,7 +53,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 50.0,
                 "shares": 1000,
-                "currentPrice": 59.1,
+                "currentPrice": 58.7,
                 "isEmerging": true
             },
             {
@@ -53,21 +66,8 @@
                 "disburseDate": "115/12/31",
                 "subPrice": 10.0,
                 "shares": 1000,
-                "currentPrice": 10.25,
+                "currentPrice": 10.2,
                 "isEmerging": false
-            },
-            {
-                "name": "禾碩康-KY",
-                "code": "7874",
-                "market": "第一上市公司初上市",
-                "startDate": "115/12/10",
-                "endDate": "115/12/14",
-                "lotteryDate": "115/12/16",
-                "disburseDate": "115/12/22",
-                "subPrice": 115.0,
-                "shares": 1000,
-                "currentPrice": 0.0,
-                "isEmerging": true
             }
         ]
     }
