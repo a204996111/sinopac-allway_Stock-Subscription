@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-16 04:07",
+        "update_time": "2026-12-16 20:10",
         "list": [
             {
                 "name": "饗賓",
@@ -14,8 +14,34 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 248.5,
+                "currentPrice": 242.5,
                 "isEmerging": true
+            },
+            {
+                "name": "金益鼎",
+                "code": "8390",
+                "market": "上櫃增資",
+                "startDate": "115/12/18",
+                "endDate": "115/12/22",
+                "lotteryDate": "115/12/24",
+                "disburseDate": "116/01/05",
+                "subPrice": 56.5,
+                "shares": 1000,
+                "currentPrice": 67.1,
+                "isEmerging": false
+            },
+            {
+                "name": "神達",
+                "code": "3706",
+                "market": "上市增資",
+                "startDate": "115/12/18",
+                "endDate": "115/12/22",
+                "lotteryDate": "115/12/24",
+                "disburseDate": "116/01/05",
+                "subPrice": 52.0,
+                "shares": 1000,
+                "currentPrice": 60.8,
+                "isEmerging": false
             },
             {
                 "name": "吉晟生",
@@ -27,7 +53,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 41.2,
+                "currentPrice": 39.85,
                 "isEmerging": true
             },
             {
@@ -40,7 +66,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 25.5,
                 "shares": 1000,
-                "currentPrice": 30.0,
+                "currentPrice": 29.2,
                 "isEmerging": true
             },
             {
@@ -53,7 +79,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 50.0,
                 "shares": 1000,
-                "currentPrice": 58.7,
+                "currentPrice": 58.9,
                 "isEmerging": true
             },
             {
