@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-16 20:10",
+        "update_time": "2026-12-17 14:59",
         "list": [
             {
                 "name": "饗賓",
@@ -14,7 +14,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 242.5,
+                "currentPrice": 243.5,
                 "isEmerging": true
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 56.5,
                 "shares": 1000,
-                "currentPrice": 67.1,
+                "currentPrice": 68.6,
                 "isEmerging": false
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 52.0,
                 "shares": 1000,
-                "currentPrice": 60.8,
+                "currentPrice": 64.0,
                 "isEmerging": false
             },
             {
@@ -53,7 +53,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 36.4,
                 "shares": 1000,
-                "currentPrice": 39.85,
+                "currentPrice": 42.05,
                 "isEmerging": true
             },
             {
@@ -66,7 +66,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 25.5,
                 "shares": 1000,
-                "currentPrice": 29.2,
+                "currentPrice": 30.2,
                 "isEmerging": true
             },
             {
@@ -79,7 +79,7 @@
                 "disburseDate": "115/12/29",
                 "subPrice": 50.0,
                 "shares": 1000,
-                "currentPrice": 58.9,
+                "currentPrice": 58.5,
                 "isEmerging": true
             },
             {
@@ -92,7 +92,7 @@
                 "disburseDate": "115/12/31",
                 "subPrice": 10.0,
                 "shares": 1000,
-                "currentPrice": 10.2,
+                "currentPrice": 10.35,
                 "isEmerging": false
             }
         ]
