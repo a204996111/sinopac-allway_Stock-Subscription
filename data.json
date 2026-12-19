@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-18 14:22",
+        "update_time": "2026-12-19 14:00",
         "list": [
             {
                 "name": "星宇航空",
@@ -27,7 +27,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 242.5,
+                "currentPrice": 246.5,
                 "isEmerging": true
             },
             {
@@ -54,58 +54,6 @@
                 "subPrice": 52.0,
                 "shares": 1000,
                 "currentPrice": 65.3,
-                "isEmerging": false
-            },
-            {
-                "name": "吉晟生",
-                "code": "7762",
-                "market": "初上櫃",
-                "startDate": "115/12/16",
-                "endDate": "115/12/18",
-                "lotteryDate": "115/12/22",
-                "disburseDate": "115/12/29",
-                "subPrice": 36.4,
-                "shares": 1000,
-                "currentPrice": 44.5,
-                "isEmerging": true
-            },
-            {
-                "name": "普達系統",
-                "code": "6599",
-                "market": "初上櫃",
-                "startDate": "115/12/16",
-                "endDate": "115/12/18",
-                "lotteryDate": "115/12/22",
-                "disburseDate": "115/12/29",
-                "subPrice": 25.5,
-                "shares": 1000,
-                "currentPrice": 29.25,
-                "isEmerging": true
-            },
-            {
-                "name": "科明",
-                "code": "7881",
-                "market": "初上櫃",
-                "startDate": "115/12/16",
-                "endDate": "115/12/18",
-                "lotteryDate": "115/12/22",
-                "disburseDate": "115/12/29",
-                "subPrice": 50.0,
-                "shares": 1000,
-                "currentPrice": 55.8,
-                "isEmerging": true
-            },
-            {
-                "name": "欣技",
-                "code": "6160",
-                "market": "上櫃增資",
-                "startDate": "115/12/16",
-                "endDate": "115/12/18",
-                "lotteryDate": "115/12/22",
-                "disburseDate": "115/12/31",
-                "subPrice": 10.0,
-                "shares": 1000,
-                "currentPrice": 10.35,
                 "isEmerging": false
             }
         ]
