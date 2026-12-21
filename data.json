@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-20 19:58",
+        "update_time": "2026-12-21 15:01",
         "list": [
             {
                 "name": "星宇航空",
@@ -14,7 +14,7 @@
                 "disburseDate": "116/01/07",
                 "subPrice": 15.5,
                 "shares": 2000,
-                "currentPrice": 17.5,
+                "currentPrice": 17.7,
                 "isEmerging": false
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 246.5,
+                "currentPrice": 247.0,
                 "isEmerging": true
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 56.5,
                 "shares": 1000,
-                "currentPrice": 68.2,
+                "currentPrice": 68.0,
                 "isEmerging": false
             },
             {
@@ -53,7 +53,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 52.0,
                 "shares": 1000,
-                "currentPrice": 65.3,
+                "currentPrice": 69.7,
                 "isEmerging": false
             }
         ]
