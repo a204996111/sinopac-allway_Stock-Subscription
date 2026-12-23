@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-22 15:26",
+        "update_time": "2026-12-23 14:58",
         "list": [
             {
                 "name": "矽科宏晟",
@@ -14,7 +14,7 @@
                 "disburseDate": "116/01/11",
                 "subPrice": 160.0,
                 "shares": 1000,
-                "currentPrice": 168.0,
+                "currentPrice": 162.5,
                 "isEmerging": false
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "116/01/07",
                 "subPrice": 15.5,
                 "shares": 2000,
-                "currentPrice": 17.3,
+                "currentPrice": 17.1,
                 "isEmerging": false
             },
             {
@@ -40,34 +40,8 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 240.5,
+                "currentPrice": 231.5,
                 "isEmerging": true
-            },
-            {
-                "name": "金益鼎",
-                "code": "8390",
-                "market": "上櫃增資",
-                "startDate": "115/12/18",
-                "endDate": "115/12/22",
-                "lotteryDate": "115/12/24",
-                "disburseDate": "116/01/05",
-                "subPrice": 56.5,
-                "shares": 1000,
-                "currentPrice": 69.3,
-                "isEmerging": false
-            },
-            {
-                "name": "神達",
-                "code": "3706",
-                "market": "上市增資",
-                "startDate": "115/12/18",
-                "endDate": "115/12/22",
-                "lotteryDate": "115/12/24",
-                "disburseDate": "116/01/05",
-                "subPrice": 52.0,
-                "shares": 1000,
-                "currentPrice": 72.3,
-                "isEmerging": false
             }
         ]
     }
