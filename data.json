@@ -2,7 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-23 14:58",
+        "update_time": "2026-12-24 15:13",
         "list": [
             {
                 "name": "矽科宏晟",
@@ -14,7 +14,7 @@
                 "disburseDate": "116/01/11",
                 "subPrice": 160.0,
                 "shares": 1000,
-                "currentPrice": 162.5,
+                "currentPrice": 166.0,
                 "isEmerging": false
             },
             {
@@ -27,7 +27,7 @@
                 "disburseDate": "116/01/07",
                 "subPrice": 15.5,
                 "shares": 2000,
-                "currentPrice": 17.1,
+                "currentPrice": 17.15,
                 "isEmerging": false
             },
             {
@@ -40,7 +40,7 @@
                 "disburseDate": "116/01/05",
                 "subPrice": 192.0,
                 "shares": 1000,
-                "currentPrice": 231.5,
+                "currentPrice": 233.0,
                 "isEmerging": true
             }
         ]
