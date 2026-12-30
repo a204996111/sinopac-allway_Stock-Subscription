@@ -2,21 +2,7 @@
     "status": "success",
     "data": {
         "source": "github_actions",
-        "update_time": "2026-12-29 15:58",
-        "list": [
-            {
-                "name": "矽科宏晟",
-                "code": "6725",
-                "market": "上櫃增資",
-                "startDate": "115/12/24",
-                "endDate": "115/12/29",
-                "lotteryDate": "115/12/31",
-                "disburseDate": "116/01/11",
-                "subPrice": 160.0,
-                "shares": 1000,
-                "currentPrice": 168.0,
-                "isEmerging": false
-            }
-        ]
+        "update_time": "2026-12-30 15:45",
+        "list": []
     }
 }
